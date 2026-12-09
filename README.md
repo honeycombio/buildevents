@@ -462,7 +462,7 @@ default:
 
 stages:
   # .pre and .post are guaranteed to be first and last run jobs
-  # https://docs.gitlab.com/ee/ci/yaml/README.html#pre-and-post
+  # https://docs.gitlab.com/ci/yaml/
   - .pre
   - build
   - test
